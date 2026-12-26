@@ -1,0 +1,23 @@
+services:
+  backend:
+    container_name: backend_node
+    image: bakcend:1.1
+    ports:
+      - 5001:5014
+    depends_on:
+      - db
+    env_file:
+      - .env
+    networks:
+      - dbNetwork
+  db:
+    container_name: mongoDb
+    image: mongo:9.0.8-resolute 
+    ports:
+     - 27017:27017
+    networks:
+      - dbNetwork
+
+networks:
+  dbNetwork:
+    driver: bridge

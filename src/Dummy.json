@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Shamim Rana",
+    "email": "shamim@gmail.com",
+    "age": 22,
+    "role": "Admin",
+    "status": "Active",
+    "city": "Dhaka",
+    "salary": 35000,
+    "isVerified": true
+  },
+  {
+    "id": 2,
+    "name": "Rahim Ahmed",
+    "email": "rahim@gmail.com",
+    "age": 25,
+    "role": "Developer",
+    "status": "Active",
+    "city": "Chittagong",
+    "salary": 45000,
+    "isVerified": true
+  },
+  {
+    "id": 3,
+    "name": "Karim Hasan",
+    "email": "karim@gmail.com",
+    "age": 28,
+    "role": "Manager",
+    "status": "Inactive",
+    "city": "Sylhet",
+    "salary": 55000,
+    "isVerified": false
+  },
+  {
+    "id": 4,
+    "name": "Nusrat Jahan",
+    "email": "nusrat@gmail.com",
+    "age": 23,
+    "role": "Designer",
+    "status": "Active",
+    "city": "Dhaka",
+    "salary": 30000,
+    "isVerified": true
+  },
+  {
+    "id": 5,
+    "name": "Sakib Hossain",
+    "email": "sakib@gmail.com",
+    "age": 26,
+    "role": "Developer",
+    "status": "Inactive",
+    "city": "Rajshahi",
+    "salary": 40000,
+    "isVerified": false
+  },
+  {
+    "id": 6,
+    "name": "Mim Akter",
+    "email": "mim@gmail.com",
+    "age": 21,
+    "role": "Student",
+    "status": "Active",
+    "city": "Dhaka",
+    "salary": 15000,
+    "isVerified": true
+  },
+  {
+    "id": 7,
+    "name": "Tanvir Islam",
+    "email": "tanvir@gmail.com",
+    "age": 30,
+    "role": "Admin",
+    "status": "Active",
+    "city": "Khulna",
+    "salary": 60000,
+    "isVerified": true
+  },
+  {
+    "id": 8,
+    "name": "Sadia Rahman",
+    "email": "sadia@gmail.com",
+    "age": 24,
+    "role": "Developer",
+    "status": "Inactive",
+    "city": "Dhaka",
+    "salary": 42000,
+    "isVerified": false
+  }
+]
