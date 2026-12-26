@@ -44,4 +44,10 @@ jobs:
             docker compose pull backend
             docker compose up -d --force-recreate backend
             docker image prune -f
+  Emnei:
+    runs-on: ubuntu-latest
+    steps:
+      - name: emeni dekhi
+        run: echo "shamim tumi parcho"
+
 
